@@ -43,7 +43,7 @@
       [/googlequicksearchbox|(^|\.)google\./, 'google'], [/bing\./, 'bing'], [/duckduckgo/, 'duckduckgo'], [/ecosia/, 'ecosia'],
       [/startpage/, 'startpage'], [/search\.brave/, 'brave'], [/qwant/, 'qwant'], [/kagi/, 'kagi'], [/yahoo/, 'yahoo'], [/yandex/, 'yandex'],
       [/linkedin|lnkd\.in/, 'linkedin'], [/reddit/, 'reddit'], [/facebook|fb\.com|fb\.me|messenger/, 'facebook'],
-      [/instagram/, 'instagram'], [/threads\.(net|com)/, 'threads'], [/(^|\.)t\.co$|twitter|(^|\.)x\.com$/, 'x'],
+      [/instagram|^ig$/, 'instagram'], [/threads\.(net|com)/, 'threads'], [/(^|\.)t\.co$|twitter|(^|\.)x\.com$/, 'x'],
       [/youtube|youtu\.be/, 'youtube'], [/tiktok/, 'tiktok'], [/whatsapp|(^|\.)wa\.me$/, 'whatsapp'], [/pinterest/, 'pinterest'],
       [/moneybird/, 'moneybird'], [/(^|\.)kvk\.nl$/, 'kvk'], [/trustpilot/, 'trustpilot']
     ];
